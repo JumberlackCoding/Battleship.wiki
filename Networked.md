@@ -12,7 +12,11 @@ We have managed to get two players into the same server successfully!  First ste
 
 At first, we used the generic built it components of UNet to create and manage the server, as well as to synchronize the players and pieces.  We then created our own versions of those components via C# scripts in order to customize them to suit our needs.
 
+We also started using some new attributes I'd never gotten the join of working with before.
 ```C#
-void private test;
+[Command]
+void test();
 
+[ClientCallback]
+void another();
 ```
